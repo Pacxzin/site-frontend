@@ -1,0 +1,6 @@
+<div *ngIf="produto">
+    <h2>{{ produto.nome }}</h2>
+    <p>{{ produto.descricao }}</p>
+    <p><strong>Preço:</strong> R$ {{ produto.preco }}</p>
+    <p><strong>Status:</strong> {{ produto.emEstoque ? 'Em estoque' : 'Fora de estoque' }}</p>
+  </div>

@@ -1,0 +1,9 @@
+<h2>Bem-vindo à nossa loja!</h2>
+
+<button (click)="toggleBanner()">
+  {{ showBanner ? 'Ocultar Banner' : 'Mostrar Banner' }}
+</button>
+
+<div *ngIf="showBanner" style="margin-top: 20px;">
+  <img src="https://via.placeholder.com/800x200?text=Promoção+Imperdível!" alt="Banner promocional">
+</div>
